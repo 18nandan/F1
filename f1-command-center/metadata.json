@@ -1,0 +1,6 @@
+{
+  "name": "F1 Command Center",
+  "description": "High-fidelity Formula 1 engineering dashboard with real-time telemetry, constructor standings, and aerodynamic insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
